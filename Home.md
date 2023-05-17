@@ -69,6 +69,14 @@ For one of these errors:
 
 If running in Quantum Lab try the following steps
 
+1. From lab notebook go into `File` menu and select `Control Hub Panel`
+2. Click on `Stop my Lab`
+3. After it has stopped, click on `Logout`
+4. Log back into the Quantum Lab (using IBMid option)
+5. Try running the notebook cells and grading again
+
+If you still have the issues then continue with the following extra steps
+
 1. Go to your **Account details** (can be accessed from user icon top right corner in lab)
 2. Copy your API token
 3. In the lab notebook, restart the kernel

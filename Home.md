@@ -59,8 +59,8 @@ Log into your IBM quantum computing account. In the very top right corner click 
 
 For one of these errors: 
 
-- `Failed: 400 Client Error: Bad Request for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken`
-- `Failed: 401 Client Error: Unauthorized for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken`
+- `Failed: 400 Client Error: Bad Request for url: https://auth.quantum-computing.ibm.com/api/users/loginWithToken`
+- `Failed: 401 Client Error: Unauthorized for url: https://auth.quantum-computing.ibm.com/api/users/loginWithToken`
 
 If running in Quantum Lab try the following steps
 

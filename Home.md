@@ -41,3 +41,7 @@ We encourage you complete the Labs in the given order as this is the intended st
 ## Do I need an IBMid associated with my IBM Quantum Account?
 
 Yes, you'll need an IBMid associated with your IBM Quantum account in order to complete the Challenge. If you don't already have one, please [register a new IBMid](https://auth.quantum-computing.ibm.com/auth/idaas) using the SAME email address associated with your IBM Quantum account. If you have any questions or face any issues, please let us know in the Discord.
+
+## How do I find the backends associated with my account?
+
+Log into your IBM quantum computing account. In the very top right corner click on the "person" icon, then "Account settings." From there, look to the very bottom. There will be a table with "instance" and "compute resources". Search for the line with "qc-spring." In that line click on "1 system". That will open up your backend, see column "Name"

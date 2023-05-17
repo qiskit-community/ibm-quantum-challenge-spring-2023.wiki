@@ -55,6 +55,28 @@ Yes, you'll need an IBMid associated with your IBM Quantum account in order to c
 ### _AKA - what's the deal with hub / group / projects?_
 Log into your IBM quantum computing account. In the very top right corner click on the "person" icon, then "Account settings." From there, look to the very bottom. There will be a table with "instance" and "compute resources". Search for the line with "qc-spring." In that line click on "1 system". That will open up your backend, see column "Name"
 
+## - I encountered this error Failed: 400 Client Error: / Failed: 401 Client Error: Unauthorized for url:
+
+For `Failed: 400 Client Error: Bad Request for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken` or `Failed: 401 Client Error: Unauthorized for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken` while running the notebook locally, you can try to run the following code in your local Jupyter notebook cell.
+
+```
+%env QXToken=YOUR_IBM_QUANTUM_TOKEN
+%env QC_GRADING_ENDPOINT=https://qac-grading.quantum-computing.ibm.com
+%env QXAuthURL=https://auth.quantum-computing.ibm.com/api
+```
+
+You can may need to run these again every time after restarting kernel. You can verify these environmental variables by running the following code:
+
+import os
+```python
+print((os.environ['QXToken'],
+os.environ['QC_GRADING_ENDPOINT'],
+os.environ['QXAuthURL']))
+```
+
+If you [follow these steps](#--how-to-save-ibm-quantum-account-locally-and-use-it-to-submit-jobs) to find your IBM Quantum token.
+
+
 
 
 ***
@@ -81,3 +103,25 @@ If you don't have the latest version installed. You can run `pip install qiskit[
 
 Note: Make sure to restart the kernel to use updated packages.
 
+## - Can I check answers on a local computer?
+
+Yes it is possible. But similar to the above question, we strongly recommend you solve the exercises and check answers on the [challenge portal](http://challenges.quantum-computing.ibm.com/spring-2023). If you really want to check answers on a local computer, you need to install the [grading client](https://github.com/qiskit-community/ibm-quantum-challenge-spring-2023) in addition to downloading the notebooks.
+
+For details on how to setup the grader locally:
+- Make sure you install all the libraries above in your environment
+- Install the qc grader by running `pip install git+https://github.com/qiskit-community/Quantum-Challenge-Grader.git`
+- Set your environment variables
+  * %env QXToken=YOUR_IBM_QUANTUM_TOKEN
+  * %env QC_GRADING_ENDPOINT=https://qac-grading.quantum-computing.ibm.com.
+  * %env QXAuthURL=https://auth.quantum-computing.ibm.com/api
+- Set your token from the [dashboard](https://quantum-computing.ibm.com) Do not add any quotes and DO NOT share this key with anyone
+- Test out to see if it works by running a grading cell
+
+
+##  - How can I check the grader version?
+
+Please make sure you have installed the latest 0.15.x version of the grader. You can verify the grader version using the following code in a Jupyter notebook cell:
+``` python
+import qc_grader
+qc_grader.__version__
+```

@@ -57,7 +57,7 @@ Log into your IBM quantum computing account. In the very top right corner click 
 
 ## I encountered the error: Login with some authorized provider required.
 
-Please make sure you have an IBMid and are logging in with the IBMid i.e., not using the Google account, GitHub account, etc Single Sign-On)
+Please make sure you have an IBMid and are logging in with the IBMid option i.e., not using the Google account, GitHub account, etc Single Sign-On)
 
 
 ## I encountered this error Failed: 400 Client Error: / Failed: 401 Client Error: Unauthorized for url:

@@ -9,6 +9,13 @@ We will update this throughout the duration of the Challenge.
 
 ***
 
+## How does the Challenge work? 
+
+The Challenge is a series of five guided Labs, in the form of Jupyter notebooks hosted on IBM Quantum Labs. Each Lab file is a mixture of  tutorial content and coding exercises for you to learn from and prove your knowledge. The Labs are self-paced - you can work on them whenever you have time. They are also individual - every participant is trying to solve each Lab alone, but you can talk with others on the official Discord, or however you prefer to chat.
+
+## I'm not in the Discord, why not?
+
+Only registered users received the email to the Discord. If you registered and still did not get this email, check your spam folder. If it's not there, then likely there was a typo when you submitted your email. 
 
 ## How do I submit an answer?
 

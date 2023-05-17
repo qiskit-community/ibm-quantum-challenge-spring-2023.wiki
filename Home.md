@@ -67,8 +67,8 @@ For `Failed: 400 Client Error: Bad Request for url: https://auth-dev.quantum-com
 
 You can may need to run these again every time after restarting kernel. You can verify these environmental variables by running the following code:
 
-import os
 ```python
+import os
 print((os.environ['QXToken'],
 os.environ['QC_GRADING_ENDPOINT'],
 os.environ['QXAuthURL']))

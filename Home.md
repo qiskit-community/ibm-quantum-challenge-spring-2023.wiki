@@ -55,9 +55,28 @@ Yes, you'll need an IBMid associated with your IBM Quantum account in order to c
 ### _AKA - what's the deal with hub / group / projects?_
 Log into your IBM quantum computing account. In the very top right corner click on the "person" icon, then "Account settings." From there, look to the very bottom. There will be a table with "instance" and "compute resources". Search for the line with "qc-spring." In that line click on "1 system". That will open up your backend, see column "Name"
 
-## - I encountered this error Failed: 400 Client Error: / Failed: 401 Client Error: Unauthorized for url:
+## I encountered this error Failed: 400 Client Error: / Failed: 401 Client Error: Unauthorized for url:
 
-For `Failed: 400 Client Error: Bad Request for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken` or `Failed: 401 Client Error: Unauthorized for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken` while running the notebook locally, you can try to run the following code in your local Jupyter notebook cell.
+For one of these errors: 
+
+- `Failed: 400 Client Error: Bad Request for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken`
+- `Failed: 401 Client Error: Unauthorized for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken`
+
+If running in Quantum Lab try the following steps
+
+1. Go to your **Account details** (can be accessed from user icon top right corner in lab)
+2. Copy your API token
+3. In the lab notebook, restart the kernel
+4. Enter the following in a new cell at the top of the notebook (set it to the token copied from your **Account details**... do not use quotes)
+
+```
+%env QXToken=YOUR_IBM_QUANTUM_TOKEN
+```
+
+5. Run the cell
+6. Continue/try running rest of the notebook cells
+
+If running the notebook locally, you can try to run the following code in your local Jupyter notebook cell.
 
 ```
 %env QXToken=YOUR_IBM_QUANTUM_TOKEN
@@ -69,9 +88,9 @@ You can may need to run these again every time after restarting kernel. You can 
 
 ```python
 import os
-print((os.environ['QXToken'],
-os.environ['QC_GRADING_ENDPOINT'],
-os.environ['QXAuthURL']))
+print(os.environ['QXToken'])
+print(os.environ['QC_GRADING_ENDPOINT'])
+print(os.environ['QXAuthURL'])
 ```
 
 If you [follow these steps](#--how-to-save-ibm-quantum-account-locally-and-use-it-to-submit-jobs) to find your IBM Quantum token.

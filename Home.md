@@ -9,6 +9,8 @@ We will update this throughout the duration of the Challenge.
 
 ***
 
+# General Questions
+
 ## How does the Challenge work? 
 
 The Challenge is a series of five guided Labs, in the form of Jupyter notebooks hosted on IBM Quantum Labs. Each Lab file is a mixture of  tutorial content and coding exercises for you to learn from and prove your knowledge. The Labs are self-paced - you can work on them whenever you have time. They are also individual - every participant is trying to solve each Lab alone, but you can talk with others on the official Discord, or however you prefer to chat.
@@ -52,3 +54,30 @@ Yes, you'll need an IBMid associated with your IBM Quantum account in order to c
 ## How do I find the backends associated with my account?
 ### _AKA - what's the deal with hub / group / projects?_
 Log into your IBM quantum computing account. In the very top right corner click on the "person" icon, then "Account settings." From there, look to the very bottom. There will be a table with "instance" and "compute resources". Search for the line with "qc-spring." In that line click on "1 system". That will open up your backend, see column "Name"
+
+
+
+***
+
+
+# Technical Questions
+
+## - Can I run the challenge notebooks on a local computer?
+
+Yes it is possible. But for a minimal setup experience and seamless progress tracking, we strongly recommend you solve the exercises on the [challenge portal](http://challenges.quantum-computing.ibm.com/spring-2023). If you really want to run the exercises locally, you can download the notebooks from the [challenge repository](https://github.com/qiskit-community/ibm-quantum-challenge-spring-2023) and run using Jupyter notebook. Please make sure you have installed the following Qiskit version:
+
+- `qiskit-aer` : >=  0.12.0
+- `qiskit-ibm-provider` : >=  0.5.2
+- `qiskit-ibmq-provider` : >= 0.20.2
+- `qiskit-terra` : >= 0.23.3
+
+You can check what Qiskit versions you have installed by running `pip list | grep qiskit` in a terminal window or by running the following code in a Jupyter notebook cell:
+```python
+import qiskit.tools.jupyter
+%qiskit_version_table
+```
+
+If you don't have the latest version installed. You can run `pip install qiskit[all]` in a terminal to install all of the Qiskit packages. If you receive an error, try running `pip install qiskit\[all]`.
+
+Note: Make sure to restart the kernel to use updated packages.
+
